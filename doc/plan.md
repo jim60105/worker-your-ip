@@ -215,11 +215,11 @@ Following TDD, we write tests before implementation.
 ```json
 {
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "^1.0.0",
-    "@cloudflare/workers-types": "^5.20260823.1",
-    "typescript": "^5.7.3",
-    "vitest": "^4.1.11",
-    "wrangler": "^4.125.0"
+    "@cloudflare/vitest-plugin": "^1.13.2",
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.177.0"
   }
 }
 ```
